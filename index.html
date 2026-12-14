@@ -176,7 +176,7 @@ h1 { font-family: var(--font-display); font-size: 30px; line-height: 1.1; margin
 .levels button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .stage { --rows: 4; --wrows: 4; display: flex; justify-content: center; }
 .stage-in { position: relative; display: flex; align-items: stretch; justify-content: center; width: 100%; }
-.count { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; background: rgba(13, 18, 16, 0.72); border-radius: 12px; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+.count { position: absolute; inset: -6px; z-index: 5; display: grid; place-items: center; background: rgba(13, 18, 16, 0.72); border-radius: 14px; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
 .count.on { opacity: 1; }
 .startlayer { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; background: rgba(13, 18, 16, 0.6); border-radius: 12px; transition: opacity 0.25s; }
 .startlayer[hidden] { display: none; }
@@ -193,7 +193,7 @@ h1 { font-family: var(--font-display); font-size: 30px; line-height: 1.1; margin
   .vtrack { position: static; flex: none; width: 14px; margin-left: 12px; border-radius: 7px; transition: width 0.55s ease, margin-left 0.55s ease, opacity 0.4s ease; }
   .vtrack i { border-radius: 7px; }
   .stage.gone .vtrack { width: 0; margin-left: 0; opacity: 0; }
-  .count, .startlayer { inset: 0 26px 0 0; }
+  .count, .startlayer { inset: -6px 20px -6px -6px; }
 }
 
 .tray, .result, .hand, .levels button { -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
@@ -456,7 +456,7 @@ details.rules ol { padding-left: 20px; margin: 10px 0 0; }
     <p class="rkmsg" id="rkMsg"></p>
   </div>
 </div>
-<footer class="ver">v2.2 · 2026-12-14</footer>
+<footer class="ver">v2.3 · 2026-12-14</footer>
 
 <script>
 (function () {
