@@ -456,7 +456,7 @@ details.rules ol { padding-left: 20px; margin: 10px 0 0; }
     <p class="rkmsg" id="rkMsg"></p>
   </div>
 </div>
-<footer class="ver">v2.3 · 2026-12-14</footer>
+<footer class="ver">v2.0 · 2026-12-14</footer>
 
 <script>
 (function () {
@@ -1061,8 +1061,9 @@ details.rules ol { padding-left: 20px; margin: 10px 0 0; }
     t.games += 1;
     if (optimal) t.top += 1;
     saveTally(n, t);
-    showTally(n);
+    // Add the game to the synced record first, so the chip shows the new total as soon as the game ends.
     sync.recordGame(n, optimal);
+    showTally(n);
   }
 
   // ---- Record sync (Firebase Realtime Database) ----
