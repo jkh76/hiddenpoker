@@ -456,7 +456,7 @@ details.rules ol { padding-left: 20px; margin: 10px 0 0; }
     <p class="rkmsg" id="rkMsg"></p>
   </div>
 </div>
-<footer class="ver">v2.1 · 2026-12-14</footer>
+<footer class="ver">v2.2 · 2026-12-14</footer>
 
 <script>
 (function () {
@@ -798,6 +798,9 @@ details.rules ol { padding-left: 20px; margin: 10px 0 0; }
     state.picks = [];
     state.phase = 'count';
     setLevelsLocked(true);
+    // Record chip: show the current total right away, then pull in games played on other devices since last time.
+    showTally(state.n);
+    sync.refresh();
     hideBurst();
     clearInterval(state.timer);
     clearTimeout(state.cd);
